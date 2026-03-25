@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الروبي لايجار السيارات | El Roby Car Rental - Cairo & Giza</title>
+    <meta name="description" content="Premium car rental in Cairo & Giza. Affordable rates, flexible booking, WhatsApp support. Pickup from Sheikh Zayed & Al Haram locations. احجز سيارتك الآن">
+    <meta name="keywords" content="car rental cairo, rent car giza, ايجار سيارات القاهرة, الروبي, el roby, sheikh zayed car rental, haram car rental, تأجير سيارات">
+    <meta property="og:title" content="الروبي لايجار السيارات | El Roby Car Rental">
+    <meta property="og:description" content="Premium car rental in Cairo & Giza at affordable rates. Book via WhatsApp!">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:locale:alternate" content="en_EG">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoRental",
+        "name": "الروبي لايجار السيارات - El Roby Car Rental",
+        "description": "Premium car rental service in Cairo and Giza with affordable rates and flexible booking options",
+        "url": "https://elroby-rental.com",
+        "telephone": "+201000000000",
+        "address": [
+            {
+                "@type": "PostalAddress",
+                "streetAddress": "مول A بلازا، وصلة دهشور، مدخل 5",
+                "addressLocality": "الشيخ زايد - 6 أكتوبر",
+                "addressRegion": "الجيزة",
+                "postalCode": "41516",
+                "addressCountry": "EG"
+            },
+            {
+                "@type": "PostalAddress",
+                "streetAddress": "شارع الهرم",
+                "addressLocality": "الهرم",
+                "addressRegion": "الجيزة",
+                "addressCountry": "EG"
+            }
+        ],
+        "geo": [
+            {
+                "@type": "GeoCoordinates",
+                "latitude": "30.0131",
+                "longitude": "31.0087"
+            }
+        ],
+        "openingHours": "Mo-Su 08:00-22:00",
+        "priceRange": "$$",
+        "paymentAccepted": ["Cash", "Credit Card", "Vodafone Cash", "InstaPay", "Fawry"],
+        "currenciesAccepted": "EGP",
+        "areaServed": {
+            "@type": "City",
+            "name": "Cairo"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Language Toggle Banner -->
+    <div class="lang-banner" id="langBanner">
+        <div class="container">
+            <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()">
+                <span class="lang-icon">🌐</span>
+                <span id="langLabel">English</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <div class="logo-mark">R</div>
+                <div class="logo-text">
+                    <span class="logo-ar">الروبي</span>
+                    <span class="logo-en">EL ROBY</span>
+                </div>
+            </a>
+            <nav class="nav" id="mainNav">
+                <a href="#fleet" class="nav-link" data-ar="السيارات" data-en="Fleet">السيارات</a>
+                <a href="#services" class="nav-link" data-ar="الخدمات" data-en="Services">الخدمات</a>
+                <a href="#locations" class="nav-link" data-ar="الفروع" data-en="Locations">الفروع</a>
+                <a href="#pricing" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+                <a href="#faq" class="nav-link" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a>
+                <a href="#contact" class="nav-link" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-inner">
+            <a href="#booking" class="mobile-nav-link" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+            <a href="#fleet" class="mobile-nav-link" data-ar="السيارات" data-en="Fleet">السيارات</a>
+            <a href="#services" class="mobile-nav-link" data-ar="الخدمات" data-en="Services">الخدمات</a>
+            <a href="#locations" class="mobile-nav-link" data-ar="الفروع" data-en="Locations">الفروع</a>
+            <a href="#pricing" class="mobile-nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+            <a href="#faq" class="mobile-nav-link" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a>
+            <a href="#contact" class="mobile-nav-link" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge" data-ar="🚗 أفضل أسعار في القاهرة والجيزة" data-en="🚗 Best Rates in Cairo & Giza">🚗 أفضل أسعار في القاهرة والجيزة</div>
+            <h1 class="hero-title" data-ar="استأجر سيارتك<br>بأسهل طريقة" data-en="Rent Your Car<br>The Easy Way">استأجر سيارتك<br>بأسهل طريقة</h1>
+            <p class="hero-subtitle" data-ar="سيارات فاخرة واقتصادية بأسعار تنافسية. احجز عبر واتساب في ثوانٍ. توصيل مجاني لباب بيتك." data-en="Premium & economy cars at competitive rates. Book via WhatsApp in seconds. Free delivery to your door.">سيارات فاخرة واقتصادية بأسعار تنافسية. احجز عبر واتساب في ثوانٍ. توصيل مجاني لباب بيتك.</p>
+            <div class="hero-ctas">
+                <a href="#booking" class="btn btn-primary btn-lg" data-ar="احجز سيارتك الآن" data-en="Book Your Car Now">احجز سيارتك الآن</a>
+                <a href="https://wa.me/201000000000?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%A6%D8%AC%D8%A7%D8%B1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9" class="btn btn-whatsapp btn-lg" target="_blank" data-ar="💬 احجز عبر واتساب" data-en="💬 Book via WhatsApp">💬 احجز عبر واتساب</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-ar="٥٠+" data-en="50+">٥٠+</span>
+                    <span class="stat-label" data-ar="سيارة متاحة" data-en="Cars Available">سيارة متاحة</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-ar="٢" data-en="2">٢</span>
+                    <span class="stat-label" data-ar="فرع في الجيزة" data-en="Locations in Giza">فرع في الجيزة</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-ar="٢٤/٧" data-en="24/7">٢٤/٧</span>
+                    <span class="stat-label" data-ar="دعم واتساب" data-en="WhatsApp Support">دعم واتساب</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-ar="⭐ ٤.٩" data-en="⭐ 4.9">⭐ ٤.٩</span>
+                    <span class="stat-label" data-ar="تقييم العملاء" data-en="Customer Rating">تقييم العملاء</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container">
+            <div class="trust-items">
+                <div class="trust-item" data-ar="✅ بدون تأمين مقدم" data-en="✅ No Upfront Deposit">✅ بدون تأمين مقدم</div>
+                <div class="trust-item" data-ar="🚚 توصيل مجاني" data-en="🚚 Free Delivery">🚚 توصيل مجاني</div>
+                <div class="trust-item" data-ar="💰 كاش أو فودافون كاش" data-en="💰 Cash or Vodafone Cash">💰 كاش أو فودافون كاش</div>
+                <div class="trust-item" data-ar="📋 بدون رسوم خفية" data-en="📋 No Hidden Fees">📋 بدون رسوم خفية</div>
+                <div class="trust-item" data-ar="🔧 صيانة دورية" data-en="🔧 Regular Maintenance">🔧 صيانة دورية</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Widget -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="booking-card">
+                <h2 class="booking-title" data-ar="احجز سيارتك" data-en="Book Your Car">احجز سيارتك</h2>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-ar="فرع الاستلام" data-en="Pickup Location">فرع الاستلام</label>
+                            <select name="pickup_location" required>
+                                <option value="" data-ar="اختر الفرع" data-en="Select Location" disabled selected>اختر الفرع</option>
+                                <option value="sheikh-zayed" data-ar="الشيخ زايد - مول A بلازا" data-en="Sheikh Zayed - Mall A Plaza">الشيخ زايد - مول A بلازا</option>
+                                <option value="haram" data-ar="الهرم - الجيزة" data-en="Al Haram - Giza">الهرم - الجيزة</option>
+                                <option value="delivery" data-ar="🚚 توصيل لعنوانك" data-en="🚚 Deliver to My Address">🚚 توصيل لعنوانك</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="deliveryAddress" style="display:none;">
+                            <label data-ar="عنوان التوصيل" data-en="Delivery Address">عنوان التوصيل</label>
+                            <input type="text" name="delivery_address" data-placeholder-ar="ادخل عنوانك بالتفصيل" data-placeholder-en="Enter your full address" placeholder="ادخل عنوانك بالتفصيل">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-ar="تاريخ الاستلام" data-en="Pickup Date">تاريخ الاستلام</label>
+                            <input type="date" name="pickup_date" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-ar="وقت الاستلام" data-en="Pickup Time">وقت الاستلام</label>
+                            <select name="pickup_time" required>
+                                <option value="08:00">08:00</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00" selected>10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                                <option value="22:00">22:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-ar="تاريخ الإرجاع" data-en="Return Date">تاريخ الإرجاع</label>
+                            <input type="date" name="return_date" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-ar="وقت الإرجاع" data-en="Return Time">وقت الإرجاع</label>
+                            <select name="return_time" required>
+                                <option value="08:00">08:00</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00" selected>10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                                <option value="22:00">22:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="different_return" id="differentReturn">
+                                <span data-ar="إرجاع في فرع مختلف" data-en="Return to different location">إرجاع في فرع مختلف</span>
+                            </label>
+                        </div>
+                        <div class="form-group" id="returnLocationGroup" style="display:none;">
+                            <label data-ar="فرع الإرجاع" data-en="Return Location">فرع الإرجاع</label>
+                            <select name="return_location">
+                                <option value="sheikh-zayed" data-ar="الشيخ زايد - مول A بلازا" data-en="Sheikh Zayed - Mall A Plaza">الشيخ زايد - مول A بلازا</option>
+                                <option value="haram" data-ar="الهرم - الجيزة" data-en="Al Haram - Giza">الهرم - الجيزة</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-ar="نوع السيارة" data-en="Car Type">نوع السيارة</label>
+                            <select name="car_type">
+                                <option value="any" data-ar="أي نوع" data-en="Any Type">أي نوع</option>
+                                <option value="economy" data-ar="اقتصادية" data-en="Economy">اقتصادية</option>
+                                <option value="sedan" data-ar="سيدان" data-en="Sedan">سيدان</option>
+                                <option value="suv" data-ar="SUV دفع رباعي" data-en="SUV">SUV دفع رباعي</option>
+                                <option value="luxury" data-ar="فاخرة" data-en="Luxury">فاخرة</option>
+                                <option value="van" data-ar="فان / ميكروباص" data-en="Van / Minibus">فان / ميكروباص</option>
+                            </select>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="with_driver" id="withDriver">
+                                <span data-ar="🧑‍✈️ أريد سائق" data-en="🧑‍✈️ I need a driver">🧑‍✈️ أريد سائق</span>
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full" data-ar="عرض السيارات المتاحة" data-en="Show Available Cars">عرض السيارات المتاحة</button>
+                    <p class="booking-note" data-ar="أو احجز مباشرة عبر واتساب للرد الفوري" data-en="Or book directly via WhatsApp for instant response">أو احجز مباشرة عبر واتساب للرد الفوري</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section class="fleet-section" id="fleet">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="أسطولنا" data-en="Our Fleet">أسطولنا</h2>
+                <p class="section-subtitle" data-ar="سيارات حديثة ومُصانة بعناية لكل احتياجاتك" data-en="Modern, well-maintained cars for every need">سيارات حديثة ومُصانة بعناية لكل احتياجاتك</p>
+            </div>
+
+            <!-- Fleet Filter -->
+            <div class="fleet-filter">
+                <button class="filter-btn active" data-filter="all" data-ar="الكل" data-en="All">الكل</button>
+                <button class="filter-btn" data-filter="economy" data-ar="اقتصادية" data-en="Economy">اقتصادية</button>
+                <button class="filter-btn" data-filter="sedan" data-ar="سيدان" data-en="Sedan">سيدان</button>
+                <button class="filter-btn" data-filter="suv" data-ar="SUV" data-en="SUV">SUV</button>
+                <button class="filter-btn" data-filter="luxury" data-ar="فاخرة" data-en="Luxury">فاخرة</button>
+                <button class="filter-btn" data-filter="van" data-ar="فان" data-en="Van">فان</button>
+            </div>
+
+            <!-- Fleet Grid -->
+            <div class="fleet-grid" id="fleetGrid">
+                <!-- Economy Cars -->
+                <div class="car-card" data-category="economy">
+                    <div class="car-badge economy" data-ar="اقتصادية" data-en="Economy">اقتصادية</div>
+                    <div class="car-image">
+                        <div class="car-placeholder">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M40 85h120M50 85l10-25h80l10 25M65 60l5-15h60l5 15M55 85a10 10 0 1 1-20 0 10 10 0 0 1 20 0zM165 85a10 10 0 1 1-20 0 10 10 0 0 1 20 0z" stroke="currentColor" stroke-width="3"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="هيونداي أكسنت" data-en="Hyundai Accent">هيونداي أكسنت</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٤ ركاب" data-en="4 Seats">٤ ركاب</span>
+                            <span data-ar="بنزين ٩٢" data-en="Petrol 92">بنزين ٩٢</span>
+                            <span data-ar="تكييف" data-en="A/C">تكييف</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">٨٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+هيونداي+أكسنت" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="economy">
+                    <div class="car-badge economy" data-ar="اقتصادية" data-en="Economy">اقتصادية</div>
+                    <div class="car-image">
+                        <div class="car-placeholder">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M40 85h120M50 85l10-25h80l10 25M65 60l5-15h60l5 15M55 85a10 10 0 1 1-20 0 10 10 0 0 1 20 0zM165 85a10 10 0 1 1-20 0 10 10 0 0 1 20 0z" stroke="currentColor" stroke-width="3"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="نيسان صني" data-en="Nissan Sunny">نيسان صني</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٤ ركاب" data-en="4 Seats">٤ ركاب</span>
+                            <span data-ar="بنزين ٩٢" data-en="Petrol 92">بنزين ٩٢</span>
+                            <span data-ar="تكييف" data-en="A/C">تكييف</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">٧٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+نيسان+صني" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="economy">
+                    <div class="car-badge economy" data-ar="اقتصادية" data-en="Economy">اقتصادية</div>
+                    <div class="car-image">
+                        <div class="car-placeholder">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M40 85h120M50 85l10-25h80l10 25M65 60l5-15h60l5 15M55 85a10 10 0 1 1-20 0 10 10 0 0 1 20 0zM165 85a10 10 0 1 1-20 0 10 10 0 0 1 20 0z" stroke="currentColor" stroke-width="3"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="شيفروليه أوبترا" data-en="Chevrolet Optra">شيفروليه أوبترا</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٤ ركاب" data-en="4 Seats">٤ ركاب</span>
+                            <span data-ar="بنزين ٩٢" data-en="Petrol 92">بنزين ٩٢</span>
+                            <span data-ar="تكييف" data-en="A/C">تكييف</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">٧٥٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+شيفروليه+أوبترا" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sedan Cars -->
+                <div class="car-card" data-category="sedan">
+                    <div class="car-badge sedan" data-ar="سيدان" data-en="Sedan">سيدان</div>
+                    <div class="car-image">
+                        <div class="car-placeholder sedan-icon">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M30 80h140M45 80l15-30h80l15 30M65 50l8-18h54l8 18M50 80a12 12 0 1 1-24 0 12 12 0 0 1 24 0zM174 80a12 12 0 1 1-24 0 12 12 0 0 1 24 0z" stroke="currentColor" stroke-width="3"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="تويوتا كورولا" data-en="Toyota Corolla">تويوتا كورولا</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٥ ركاب" data-en="5 Seats">٥ ركاب</span>
+                            <span data-ar="بنزين ٩٢" data-en="Petrol 92">بنزين ٩٢</span>
+                            <span data-ar="تكييف" data-en="A/C">تكييف</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">١,١٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+تويوتا+كورولا" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="sedan">
+                    <div class="car-badge sedan" data-ar="سيدان" data-en="Sedan">سيدان</div>
+                    <div class="car-image">
+                        <div class="car-placeholder sedan-icon">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M30 80h140M45 80l15-30h80l15 30M65 50l8-18h54l8 18M50 80a12 12 0 1 1-24 0 12 12 0 0 1 24 0zM174 80a12 12 0 1 1-24 0 12 12 0 0 1 24 0z" stroke="currentColor" stroke-width="3"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="هيونداي إلنترا" data-en="Hyundai Elantra">هيونداي إلنترا</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٥ ركاب" data-en="5 Seats">٥ ركاب</span>
+                            <span data-ar="بنزين ٩٢" data-en="Petrol 92">بنزين ٩٢</span>
+                            <span data-ar="تكييف" data-en="A/C">تكييف</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">١,٠٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+هيونداي+إلنترا" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SUV Cars -->
+                <div class="car-card" data-category="suv">
+                    <div class="car-badge suv" data-ar="SUV" data-en="SUV">SUV</div>
+                    <div class="car-image">
+                        <div class="car-placeholder suv-icon">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M25 75h150M40 75l10-30h100l10 30M55 45l5-15h80l5 15M45 75a14 14 0 1 1-28 0 14 14 0 0 1 28 0zM183 75a14 14 0 1 1-28 0 14 14 0 0 1 28 0z" stroke="currentColor" stroke-width="3.5"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="تويوتا فورتشنر" data-en="Toyota Fortuner">تويوتا فورتشنر</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٧ ركاب" data-en="7 Seats">٧ ركاب</span>
+                            <span data-ar="ديزل" data-en="Diesel">ديزل</span>
+                            <span data-ar="دفع رباعي" data-en="4WD">دفع رباعي</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">٢,٥٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+تويوتا+فورتشنر" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="suv">
+                    <div class="car-badge suv" data-ar="SUV" data-en="SUV">SUV</div>
+                    <div class="car-image">
+                        <div class="car-placeholder suv-icon">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M25 75h150M40 75l10-30h100l10 30M55 45l5-15h80l5 15M45 75a14 14 0 1 1-28 0 14 14 0 0 1 28 0zM183 75a14 14 0 1 1-28 0 14 14 0 0 1 28 0z" stroke="currentColor" stroke-width="3.5"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="هيونداي توسان" data-en="Hyundai Tucson">هيونداي توسان</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٥ ركاب" data-en="5 Seats">٥ ركاب</span>
+                            <span data-ar="بنزين ٩٢" data-en="Petrol 92">بنزين ٩٢</span>
+                            <span data-ar="تكييف" data-en="A/C">تكييف</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">١,٨٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+هيونداي+توسان" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Luxury Cars -->
+                <div class="car-card" data-category="luxury">
+                    <div class="car-badge luxury" data-ar="فاخرة" data-en="Luxury">فاخرة</div>
+                    <div class="car-image">
+                        <div class="car-placeholder luxury-icon">
+                            <svg viewBox="0 0 200 120" fill="none"><path d="M20 78h160M38 78l12-28h100l12 28M55 50l7-16h76l7 16M42 78a13 13 0 1 1-26 0 13 13 0 0 1 26 0zM184 78a13 13 0 1 1-26 0 13 13 0 0 1 26 0z" stroke="currentColor" stroke-width="2.5"/><circle cx="100" cy="50" r="4" fill="currentColor"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="مرسيدس E-Class" data-en="Mercedes E-Class">مرسيدس E-Class</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="٥ ركاب" data-en="5 Seats">٥ ركاب</span>
+                            <span data-ar="بنزين ٩٥" data-en="Petrol 95">بنزين ٩٥</span>
+                            <span data-ar="جلد" data-en="Leather">جلد</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">٤,٥٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+مرسيدس+E-Class" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Van -->
+                <div class="car-card" data-category="van">
+                    <div class="car-badge van" data-ar="فان" data-en="Van">فان</div>
+                    <div class="car-image">
+                        <div class="car-placeholder van-icon">
+                            <svg viewBox="0 0 200 120" fill="none"><rect x="30" y="35" width="140" height="55" rx="8" stroke="currentColor" stroke-width="3"/><path d="M55 90a12 12 0 1 1-24 0M169 90a12 12 0 1 1-24 0M30 60h140" stroke="currentColor" stroke-width="3"/></svg>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name" data-ar="تويوتا هايس" data-en="Toyota HiAce">تويوتا هايس</h3>
+                        <div class="car-specs">
+                            <span data-ar="أوتوماتيك" data-en="Automatic">أوتوماتيك</span>
+                            <span data-ar="١٤ راكب" data-en="14 Seats">١٤ راكب</span>
+                            <span data-ar="ديزل" data-en="Diesel">ديزل</span>
+                            <span data-ar="تكييف" data-en="A/C">تكييف</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="price-amount">٣,٠٠٠</span>
+                            <span class="price-currency" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="#booking" class="btn btn-primary btn-sm" data-ar="احجز" data-en="Book">احجز</a>
+                            <a href="https://wa.me/201000000000?text=أريد+استئجار+تويوتا+هايس" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="خدماتنا" data-en="Our Services">خدماتنا</h2>
+                <p class="section-subtitle" data-ar="كل ما تحتاجه لتجربة قيادة مريحة في القاهرة" data-en="Everything you need for a comfortable driving experience in Cairo">كل ما تحتاجه لتجربة قيادة مريحة في القاهرة</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🧑‍✈️</div>
+                    <h3 data-ar="سائق خاص" data-en="Private Driver">سائق خاص</h3>
+                    <p data-ar="سائقين محترفين يعرفون كل شوارع القاهرة. مثالي للسياح ورجال الأعمال. متاح حتى ٨ ساعات يومياً." data-en="Professional drivers who know every street in Cairo. Perfect for tourists and business travelers. Available up to 8 hours daily.">سائقين محترفين يعرفون كل شوارع القاهرة. مثالي للسياح ورجال الأعمال. متاح حتى ٨ ساعات يومياً.</p>
+                    <span class="service-price" data-ar="من ٥٠٠ جنيه / يوم" data-en="From 500 EGP / day">من ٥٠٠ جنيه / يوم</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚚</div>
+                    <h3 data-ar="توصيل مجاني" data-en="Free Delivery">توصيل مجاني</h3>
+                    <p data-ar="نوصل السيارة لباب بيتك أو فندقك أو المطار. خدمة مجانية داخل القاهرة الكبرى والجيزة." data-en="We deliver the car to your home, hotel, or airport. Free service within Greater Cairo and Giza.">نوصل السيارة لباب بيتك أو فندقك أو المطار. خدمة مجانية داخل القاهرة الكبرى والجيزة.</p>
+                    <span class="service-price" data-ar="مجاناً" data-en="Free">مجاناً</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3 data-ar="تأمين شامل" data-en="Full Insurance">تأمين شامل</h3>
+                    <p data-ar="تأمين شامل ضد الحوادث والسرقة. راحة بال كاملة أثناء فترة الإيجار بدون مفاجآت." data-en="Comprehensive insurance against accidents and theft. Complete peace of mind during your rental with no surprises.">تأمين شامل ضد الحوادث والسرقة. راحة بال كاملة أثناء فترة الإيجار بدون مفاجآت.</p>
+                    <span class="service-price" data-ar="اختياري" data-en="Optional">اختياري</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏖️</div>
+                    <h3 data-ar="رحلات خارج القاهرة" data-en="Out-of-Cairo Trips">رحلات خارج القاهرة</h3>
+                    <p data-ar="سيارات مجهزة للسفر للساحل الشمالي، العين السخنة، الإسكندرية، والفيوم. بسائق أو بدون." data-en="Cars ready for trips to North Coast, Ain Sokhna, Alexandria, and Fayoum. With or without driver.">سيارات مجهزة للسفر للساحل الشمالي، العين السخنة، الإسكندرية، والفيوم. بسائق أو بدون.</p>
+                    <span class="service-price" data-ar="أسعار خاصة" data-en="Special Rates">أسعار خاصة</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3 data-ar="استقبال المطار" data-en="Airport Pickup">استقبال المطار</h3>
+                    <p data-ar="استقبال من مطار القاهرة الدولي أو مطار سفنكس. السيارة جاهزة عند وصولك مباشرة." data-en="Pickup from Cairo International Airport or Sphinx Airport. Car ready immediately upon your arrival.">استقبال من مطار القاهرة الدولي أو مطار سفنكس. السيارة جاهزة عند وصولك مباشرة.</p>
+                    <span class="service-price" data-ar="رسوم التوصيل فقط" data-en="Delivery fee only">رسوم التوصيل فقط</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📅</div>
+                    <h3 data-ar="إيجار شهري" data-en="Monthly Rental">إيجار شهري</h3>
+                    <p data-ar="خصومات كبيرة للإيجار الشهري والسنوي. مثالي للشركات والمقيمين. عقود مرنة." data-en="Big discounts for monthly and annual rentals. Ideal for companies and residents. Flexible contracts.">خصومات كبيرة للإيجار الشهري والسنوي. مثالي للشركات والمقيمين. عقود مرنة.</p>
+                    <span class="service-price" data-ar="خصم حتى ٣٠٪" data-en="Up to 30% off">خصم حتى ٣٠٪</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cairo Driving Tips - Unique to this market -->
+    <section class="cairo-tips" id="cairotips">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="نصائح القيادة في القاهرة" data-en="Driving Tips in Cairo">نصائح القيادة في القاهرة</h2>
+                <p class="section-subtitle" data-ar="معلومات مهمة لتجربة قيادة آمنة" data-en="Important info for a safe driving experience">معلومات مهمة لتجربة قيادة آمنة</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <span class="tip-icon">⛽</span>
+                    <h4 data-ar="أنواع البنزين" data-en="Fuel Types">أنواع البنزين</h4>
+                    <p data-ar="البنزين في مصر بالأوكتان: ٨٠، ٩٢، أو ٩٥. معظم سياراتنا تعمل ببنزين ٩٢. هنوضحلك النوع المناسب عند الاستلام." data-en="Fuel in Egypt is labeled by octane: 80, 92, or 95. Most of our cars run on 92. We'll tell you the right type at pickup.">البنزين في مصر بالأوكتان: ٨٠، ٩٢، أو ٩٥. معظم سياراتنا تعمل ببنزين ٩٢. هنوضحلك النوع المناسب عند الاستلام.</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">🚦</span>
+                    <h4 data-ar="المرور في القاهرة" data-en="Cairo Traffic">المرور في القاهرة</h4>
+                    <p data-ar="ساعات الذروة: ٧-١٠ صباحاً و ٤-٨ مساءً. استخدم تطبيق Google Maps أو Waze. خلي بالك من الدراجات النارية والتوك توك." data-en="Rush hours: 7-10 AM and 4-8 PM. Use Google Maps or Waze. Watch out for motorcycles and tuk-tuks.">ساعات الذروة: ٧-١٠ صباحاً و ٤-٨ مساءً. استخدم تطبيق Google Maps أو Waze. خلي بالك من الدراجات النارية والتوك توك.</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">📸</span>
+                    <h4 data-ar="كاميرات السرعة" data-en="Speed Cameras">كاميرات السرعة</h4>
+                    <p data-ar="كاميرات سرعة ورادار على الطريق الدائري ومحاور القاهرة. الحد الأقصى ١٠٠ كم/س على الطريق السريع و ٦٠ كم/س داخل المدينة." data-en="Speed cameras on Ring Road and Cairo axes. Max 100 km/h on highways, 60 km/h in the city.">كاميرات سرعة ورادار على الطريق الدائري ومحاور القاهرة. الحد الأقصى ١٠٠ كم/س على الطريق السريع و ٦٠ كم/س داخل المدينة.</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">🅿️</span>
+                    <h4 data-ar="مواقف السيارات" data-en="Parking">مواقف السيارات</h4>
+                    <p data-ar="استخدم الجراجات المغلقة في وسط البلد (جراج التحرير، جراج الأوبرا). في المولات الباركينج مجاني. تجنب الركن في شوارع ضيقة." data-en="Use enclosed garages downtown (Tahrir Garage, Opera Garage). Mall parking is free. Avoid parking on narrow streets.">استخدم الجراجات المغلقة في وسط البلد (جراج التحرير، جراج الأوبرا). في المولات الباركينج مجاني. تجنب الركن في شوارع ضيقة.</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">💡</span>
+                    <h4 data-ar="حزام الأمان" data-en="Seatbelts">حزام الأمان</h4>
+                    <p data-ar="حزام الأمان إجباري ومخالفة عدم ارتدائه مشددة. كمان خلي بالك إن إشارات المرور أحياناً لا تعمل والشرطة بتنظم." data-en="Seatbelts are mandatory with strict fines. Also note that traffic lights sometimes malfunction and police direct traffic.">حزام الأمان إجباري ومخالفة عدم ارتدائه مشددة. كمان خلي بالك إن إشارات المرور أحياناً لا تعمل والشرطة بتنظم.</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-icon">📞</span>
+                    <h4 data-ar="طوارئ الطريق" data-en="Roadside Emergency">طوارئ الطريق</h4>
+                    <p data-ar="اتصل بينا ٢٤/٧ في حالة أي عطل أو حادث. فريق المساعدة على الطريق يوصلك في أسرع وقت. رقم الطوارئ: ١٢٢" data-en="Call us 24/7 for any breakdown or accident. Our roadside assistance team reaches you ASAP. Emergency number: 122">اتصل بينا ٢٤/٧ في حالة أي عطل أو حادث. فريق المساعدة على الطريق يوصلك في أسرع وقت. رقم الطوارئ: ١٢٢</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="باقات الأسعار" data-en="Pricing Plans">باقات الأسعار</h2>
+                <p class="section-subtitle" data-ar="أسعار شفافة بدون رسوم خفية. كل الأسعار بالجنيه المصري" data-en="Transparent pricing with no hidden fees. All prices in Egyptian Pounds">أسعار شفافة بدون رسوم خفية. كل الأسعار بالجنيه المصري</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-ar="يومي" data-en="Daily">يومي</h3>
+                        <div class="pricing-range">
+                            <span class="price-from" data-ar="من" data-en="From">من</span>
+                            <span class="price-big">٧٠٠</span>
+                            <span class="price-unit" data-ar="جنيه / يوم" data-en="EGP / day">جنيه / يوم</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li data-ar="✅ كيلومترات غير محدودة داخل القاهرة" data-en="✅ Unlimited km within Cairo">✅ كيلومترات غير محدودة داخل القاهرة</li>
+                        <li data-ar="✅ تأمين أساسي مجاني" data-en="✅ Free basic insurance">✅ تأمين أساسي مجاني</li>
+                        <li data-ar="✅ توصيل واستلام مجاني" data-en="✅ Free delivery & pickup">✅ توصيل واستلام مجاني</li>
+                        <li data-ar="✅ مساعدة طريق ٢٤/٧" data-en="✅ 24/7 roadside assistance">✅ مساعدة طريق ٢٤/٧</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-primary btn-full" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge" data-ar="الأكثر طلباً" data-en="Most Popular">الأكثر طلباً</div>
+                    <div class="pricing-header">
+                        <h3 data-ar="أسبوعي" data-en="Weekly">أسبوعي</h3>
+                        <div class="pricing-range">
+                            <span class="price-from" data-ar="من" data-en="From">من</span>
+                            <span class="price-big">٤,٢٠٠</span>
+                            <span class="price-unit" data-ar="جنيه / أسبوع" data-en="EGP / week">جنيه / أسبوع</span>
+                        </div>
+                        <div class="savings-badge" data-ar="وفر ١٥٪" data-en="Save 15%">وفر ١٥٪</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li data-ar="✅ كل مميزات الباقة اليومية" data-en="✅ All daily plan features">✅ كل مميزات الباقة اليومية</li>
+                        <li data-ar="✅ خصم ١٥٪ على السعر اليومي" data-en="✅ 15% off daily rate">✅ خصم ١٥٪ على السعر اليومي</li>
+                        <li data-ar="✅ استبدال سيارة مجاني" data-en="✅ Free car replacement">✅ استبدال سيارة مجاني</li>
+                        <li data-ar="✅ رحلة مجانية خارج القاهرة" data-en="✅ Free out-of-Cairo trip">✅ رحلة مجانية خارج القاهرة</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-primary btn-full" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-ar="شهري" data-en="Monthly">شهري</h3>
+                        <div class="pricing-range">
+                            <span class="price-from" data-ar="من" data-en="From">من</span>
+                            <span class="price-big">١٥,٠٠٠</span>
+                            <span class="price-unit" data-ar="جنيه / شهر" data-en="EGP / month">جنيه / شهر</span>
+                        </div>
+                        <div class="savings-badge" data-ar="وفر ٣٠٪" data-en="Save 30%">وفر ٣٠٪</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li data-ar="✅ كل مميزات الباقة الأسبوعية" data-en="✅ All weekly plan features">✅ كل مميزات الباقة الأسبوعية</li>
+                        <li data-ar="✅ خصم ٣٠٪ على السعر اليومي" data-en="✅ 30% off daily rate">✅ خصم ٣٠٪ على السعر اليومي</li>
+                        <li data-ar="✅ صيانة دورية مجانية" data-en="✅ Free regular maintenance">✅ صيانة دورية مجانية</li>
+                        <li data-ar="✅ عقد مرن بدون غرامة إلغاء" data-en="✅ Flexible contract, no cancellation fee">✅ عقد مرن بدون غرامة إلغاء</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-primary btn-full" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+                </div>
+            </div>
+            <!-- Payment Methods -->
+            <div class="payment-methods">
+                <h3 data-ar="طرق الدفع المتاحة" data-en="Available Payment Methods">طرق الدفع المتاحة</h3>
+                <div class="payment-icons">
+                    <div class="payment-method">
+                        <span class="payment-icon">💵</span>
+                        <span data-ar="كاش" data-en="Cash">كاش</span>
+                    </div>
+                    <div class="payment-method">
+                        <span class="payment-icon">💳</span>
+                        <span data-ar="فيزا / ماستركارد" data-en="Visa / Mastercard">فيزا / ماستركارد</span>
+                    </div>
+                    <div class="payment-method">
+                        <span class="payment-icon">📱</span>
+                        <span data-ar="فودافون كاش" data-en="Vodafone Cash">فودافون كاش</span>
+                    </div>
+                    <div class="payment-method">
+                        <span class="payment-icon">🏦</span>
+                        <span data-ar="إنستاباي" data-en="InstaPay">إنستاباي</span>
+                    </div>
+                    <div class="payment-method">
+                        <span class="payment-icon">🏪</span>
+                        <span data-ar="فوري" data-en="Fawry">فوري</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="locations-section" id="locations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="فروعنا" data-en="Our Locations">فروعنا</h2>
+                <p class="section-subtitle" data-ar="فرعين في أفضل مواقع الجيزة لخدمتك" data-en="Two branches in the best Giza locations to serve you">فرعين في أفضل مواقع الجيزة لخدمتك</p>
+            </div>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.1!2d31.0087!3d30.0131!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458598517a282c5%3A0x70129622da688c2a!2z2KfZhNix2YjYqNmKINmE2KfZitis2KfYsSDYp9mE2LPZitio2KfYsdin2Ko!5e0!3m2!1sar!2seg!4v1"
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="location-info">
+                        <div class="location-badge" data-ar="الفرع الرئيسي" data-en="Main Branch">الفرع الرئيسي</div>
+                        <h3 data-ar="الشيخ زايد - ٦ أكتوبر" data-en="Sheikh Zayed - 6th of October">الشيخ زايد - ٦ أكتوبر</h3>
+                        <p class="location-address" data-ar="مول A بلازا، وصلة دهشور، مدخل ٥، الشيخ زايد، الجيزة ٤١٥١٦" data-en="Mall A Plaza, Dahshour Link Road, Entrance 5, Sheikh Zayed, Giza 41516">مول A بلازا، وصلة دهشور، مدخل ٥، الشيخ زايد، الجيزة ٤١٥١٦</p>
+                        <div class="location-hours">
+                            <span data-ar="🕐 مواعيد العمل: ٨ صباحاً - ١٠ مساءً يومياً" data-en="🕐 Hours: 8 AM - 10 PM Daily">🕐 مواعيد العمل: ٨ صباحاً - ١٠ مساءً يومياً</span>
+                        </div>
+                        <div class="location-features">
+                            <span class="feature-tag" data-ar="🅿️ باركينج مجاني" data-en="🅿️ Free Parking">🅿️ باركينج مجاني</span>
+                            <span class="feature-tag" data-ar="♿ دخول سهل" data-en="♿ Easy Access">♿ دخول سهل</span>
+                            <span class="feature-tag" data-ar="📍 داخل المول" data-en="📍 Inside Mall">📍 داخل المول</span>
+                        </div>
+                        <div class="location-actions">
+                            <a href="https://www.google.com/maps/dir//الروبي+لايجار+السيارات،+مول+A+بلازا،+وصلة+دهشور،+مدخل+5,+Second+Al+Sheikh+Zayed,+Giza+Governorate+41516" class="btn btn-outline btn-sm" target="_blank" data-ar="📍 الاتجاهات" data-en="📍 Get Directions">📍 الاتجاهات</a>
+                            <a href="https://wa.me/201000000000?text=أريد+زيارة+فرع+الشيخ+زايد" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="💬 واتساب" data-en="💬 WhatsApp">💬 واتساب</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-card">
+                    <div class="location-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.1!2d31.2!3d30.01!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z2KfZhNmH2LHZhQ!5e0!3m2!1sar!2seg!4v1"
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="location-info">
+                        <div class="location-badge secondary" data-ar="الفرع الثاني" data-en="Second Branch">الفرع الثاني</div>
+                        <h3 data-ar="الهرم - الجيزة" data-en="Al Haram - Giza">الهرم - الجيزة</h3>
+                        <p class="location-address" data-ar="شارع الهرم، الجيزة" data-en="Al Haram Street, Giza">شارع الهرم، الجيزة</p>
+                        <div class="location-hours">
+                            <span data-ar="🕐 مواعيد العمل: ٨ صباحاً - ١٠ مساءً يومياً" data-en="🕐 Hours: 8 AM - 10 PM Daily">🕐 مواعيد العمل: ٨ صباحاً - ١٠ مساءً يومياً</span>
+                        </div>
+                        <div class="location-features">
+                            <span class="feature-tag" data-ar="🏛️ قرب الأهرامات" data-en="🏛️ Near Pyramids">🏛️ قرب الأهرامات</span>
+                            <span class="feature-tag" data-ar="🚌 مواصلات سهلة" data-en="🚌 Easy Transport">🚌 مواصلات سهلة</span>
+                            <span class="feature-tag" data-ar="📍 شارع رئيسي" data-en="📍 Main Road">📍 شارع رئيسي</span>
+                        </div>
+                        <div class="location-actions">
+                            <a href="https://www.google.com/maps/dir//Al+Haram,+Giza" class="btn btn-outline btn-sm" target="_blank" data-ar="📍 الاتجاهات" data-en="📍 Get Directions">📍 الاتجاهات</a>
+                            <a href="https://wa.me/201000000000?text=أريد+زيارة+فرع+الهرم" class="btn btn-whatsapp-outline btn-sm" target="_blank" data-ar="💬 واتساب" data-en="💬 WhatsApp">💬 واتساب</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="آراء عملائنا" data-en="Customer Reviews">آراء عملائنا</h2>
+                <div class="reviews-aggregate">
+                    <span class="aggregate-score">٤.٩</span>
+                    <span class="aggregate-stars">★★★★★</span>
+                    <span class="aggregate-count" data-ar="من ١٢٠+ تقييم" data-en="from 120+ reviews">من ١٢٠+ تقييم</span>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">أ</div>
+                        <div>
+                            <span class="review-name" data-ar="أحمد محمد" data-en="Ahmed Mohamed">أحمد محمد</span>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="review-text" data-ar="خدمة ممتازة والسيارة كانت نظيفة جداً. التوصيل كان في الميعاد بالظبط. أنصح بيهم جداً!" data-en="Excellent service and the car was very clean. Delivery was right on time. Highly recommend!">خدمة ممتازة والسيارة كانت نظيفة جداً. التوصيل كان في الميعاد بالظبط. أنصح بيهم جداً!</p>
+                    <span class="review-date" data-ar="منذ أسبوع" data-en="1 week ago">منذ أسبوع</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">س</div>
+                        <div>
+                            <span class="review-name" data-ar="سارة عبدالله" data-en="Sara Abdullah">سارة عبدالله</span>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="review-text" data-ar="استأجرت سيارة لرحلة الساحل الشمالي. السيارة كانت حالتها ممتازة والأسعار معقولة جداً مقارنة بالمنافسين." data-en="Rented a car for a North Coast trip. Car was in excellent condition and prices very reasonable compared to competitors.">استأجرت سيارة لرحلة الساحل الشمالي. السيارة كانت حالتها ممتازة والأسعار معقولة جداً مقارنة بالمنافسين.</p>
+                    <span class="review-date" data-ar="منذ ٣ أيام" data-en="3 days ago">منذ ٣ أيام</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">م</div>
+                        <div>
+                            <span class="review-name" data-ar="محمود حسن" data-en="Mahmoud Hassan">محمود حسن</span>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="review-text" data-ar="تعاملت معاهم أكتر من مرة. السائق كان محترف ومحترم. الحجز عن طريق الواتساب سهل وسريع." data-en="Dealt with them multiple times. The driver was professional and respectful. WhatsApp booking is easy and fast.">تعاملت معاهم أكتر من مرة. السائق كان محترف ومحترم. الحجز عن طريق الواتساب سهل وسريع.</p>
+                    <span class="review-date" data-ar="منذ ٢ أسابيع" data-en="2 weeks ago">منذ ٢ أسابيع</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="الأسئلة الشائعة" data-en="Frequently Asked Questions">الأسئلة الشائعة</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="ما هي المستندات المطلوبة لاستئجار سيارة؟" data-en="What documents do I need to rent a car?">ما هي المستندات المطلوبة لاستئجار سيارة؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="للمصريين: بطاقة رقم قومي سارية + رخصة قيادة سارية. للأجانب: جواز سفر ساري + رخصة قيادة سارية + رخصة قيادة دولية (IDP)." data-en="For Egyptians: valid national ID + valid driving license. For foreigners: valid passport + valid driving license + International Driving Permit (IDP).">للمصريين: بطاقة رقم قومي سارية + رخصة قيادة سارية. للأجانب: جواز سفر ساري + رخصة قيادة سارية + رخصة قيادة دولية (IDP).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="هل يمكن الدفع نقداً (كاش)؟" data-en="Can I pay in cash?">هل يمكن الدفع نقداً (كاش)؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="نعم! نقبل الدفع نقداً، بالإضافة إلى فيزا/ماستركارد، فودافون كاش، إنستاباي، وفوري. لا حاجة لبطاقة ائتمان كتأمين مثل شركات الإيجار الكبرى." data-en="Yes! We accept cash, plus Visa/Mastercard, Vodafone Cash, InstaPay, and Fawry. No credit card required as deposit unlike major rental companies.">نعم! نقبل الدفع نقداً، بالإضافة إلى فيزا/ماستركارد، فودافون كاش، إنستاباي، وفوري. لا حاجة لبطاقة ائتمان كتأمين مثل شركات الإيجار الكبرى.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="هل يوجد حد أدنى لمدة الإيجار؟" data-en="Is there a minimum rental period?">هل يوجد حد أدنى لمدة الإيجار؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="الحد الأدنى يوم واحد (٢٤ ساعة). نوفر أيضاً باقات أسبوعية وشهرية بخصومات كبيرة تصل إلى ٣٠٪." data-en="Minimum is one day (24 hours). We also offer weekly and monthly packages with discounts up to 30%.">الحد الأدنى يوم واحد (٢٤ ساعة). نوفر أيضاً باقات أسبوعية وشهرية بخصومات كبيرة تصل إلى ٣٠٪.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="هل يمكن السفر بالسيارة خارج القاهرة؟" data-en="Can I travel outside Cairo with the car?">هل يمكن السفر بالسيارة خارج القاهرة؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="نعم! يمكنك السفر لأي مكان داخل مصر (الساحل الشمالي، العين السخنة، الإسكندرية، الأقصر، إلخ) بعد إبلاغنا. السفر خارج مصر ممنوع تماماً." data-en="Yes! You can travel anywhere within Egypt (North Coast, Ain Sokhna, Alexandria, Luxor, etc.) after notifying us. Travel outside Egypt is strictly prohibited.">نعم! يمكنك السفر لأي مكان داخل مصر (الساحل الشمالي، العين السخنة، الإسكندرية، الأقصر، إلخ) بعد إبلاغنا. السفر خارج مصر ممنوع تماماً.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="ما هو الحد الأدنى للسن لاستئجار سيارة؟" data-en="What is the minimum age to rent a car?">ما هو الحد الأدنى للسن لاستئجار سيارة؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="الحد الأدنى ٢١ سنة مع رخصة قيادة سارية لمدة سنة على الأقل. السيارات الفاخرة تتطلب ٢٥ سنة كحد أدنى." data-en="Minimum age is 21 with a valid driving license for at least 1 year. Luxury cars require minimum age of 25.">الحد الأدنى ٢١ سنة مع رخصة قيادة سارية لمدة سنة على الأقل. السيارات الفاخرة تتطلب ٢٥ سنة كحد أدنى.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="ماذا يحدث في حالة عطل أو حادث؟" data-en="What happens in case of breakdown or accident?">ماذا يحدث في حالة عطل أو حادث؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="اتصل بينا فوراً على رقم الطوارئ. فريقنا يوصلك في أسرع وقت. في حالة عطل ميكانيكي نوفر سيارة بديلة مجاناً. في حالة حادث، التأمين يغطي الأضرار حسب نوع التأمين المختار." data-en="Call us immediately on the emergency number. Our team will reach you ASAP. For mechanical breakdown, we provide a free replacement car. For accidents, insurance covers damages based on your chosen plan.">اتصل بينا فوراً على رقم الطوارئ. فريقنا يوصلك في أسرع وقت. في حالة عطل ميكانيكي نوفر سيارة بديلة مجاناً. في حالة حادث، التأمين يغطي الأضرار حسب نوع التأمين المختار.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="هل يمكن إضافة سائق إضافي؟" data-en="Can I add an additional driver?">هل يمكن إضافة سائق إضافي؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="نعم، يمكن إضافة سائق إضافي بشرط تقديم نفس المستندات المطلوبة. الرسوم الإضافية بسيطة ويتم الاتفاق عليها وقت الحجز." data-en="Yes, you can add an additional driver provided they present the same required documents. Additional fees are minimal and agreed upon at booking.">نعم، يمكن إضافة سائق إضافي بشرط تقديم نفس المستندات المطلوبة. الرسوم الإضافية بسيطة ويتم الاتفاق عليها وقت الحجز.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" data-ar="هل توفرون كرسي أطفال؟" data-en="Do you provide child safety seats?">هل توفرون كرسي أطفال؟</button>
+                    <div class="faq-answer">
+                        <p data-ar="نعم، نوفر كراسي أطفال بمقاسات مختلفة (رضيع، طفل صغير، طفل كبير) مجاناً عند الطلب وقت الحجز." data-en="Yes, we provide child safety seats in different sizes (infant, toddler, child) free of charge when requested at booking.">نعم، نوفر كراسي أطفال بمقاسات مختلفة (رضيع، طفل صغير، طفل كبير) مجاناً عند الطلب وقت الحجز.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+                <p class="section-subtitle" data-ar="نرد عليك في أقل من ٥ دقائق على واتساب" data-en="We respond in less than 5 minutes on WhatsApp">نرد عليك في أقل من ٥ دقائق على واتساب</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card whatsapp-card">
+                    <div class="contact-icon">💬</div>
+                    <h3 data-ar="واتساب (الأسرع)" data-en="WhatsApp (Fastest)">واتساب (الأسرع)</h3>
+                    <a href="https://wa.me/201000000000" class="btn btn-whatsapp btn-lg" target="_blank" data-ar="ابدأ محادثة واتساب" data-en="Start WhatsApp Chat">ابدأ محادثة واتساب</a>
+                    <p class="contact-note" data-ar="متاح ٢٤/٧ - رد فوري" data-en="Available 24/7 - Instant Response">متاح ٢٤/٧ - رد فوري</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3 data-ar="اتصل بينا" data-en="Call Us">اتصل بينا</h3>
+                    <a href="tel:+201000000000" class="contact-link">+20 100 000 0000</a>
+                    <p class="contact-note" data-ar="٨ صباحاً - ١٠ مساءً" data-en="8 AM - 10 PM">٨ صباحاً - ١٠ مساءً</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h3>
+                    <a href="mailto:info@elroby-rental.com" class="contact-link">info@elroby-rental.com</a>
+                    <p class="contact-note" data-ar="رد خلال ٢٤ ساعة" data-en="Response within 24 hours">رد خلال ٢٤ ساعة</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📘</div>
+                    <h3 data-ar="فيسبوك" data-en="Facebook">فيسبوك</h3>
+                    <a href="https://www.facebook.com/people/%D9%85%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%8A-%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/61559744343827/" class="contact-link" target="_blank" data-ar="مكتب الروبي لايجار السيارات" data-en="El Roby Car Rental">مكتب الروبي لايجار السيارات</a>
+                    <p class="contact-note" data-ar="تابعنا للعروض" data-en="Follow for deals">تابعنا للعروض</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-mark">R</div>
+                        <div class="logo-text">
+                            <span class="logo-ar">الروبي</span>
+                            <span class="logo-en">EL ROBY</span>
+                        </div>
+                    </div>
+                    <p data-ar="الروبي لايجار السيارات - خدمة تأجير سيارات متميزة في القاهرة والجيزة منذ سنوات. نقدم أفضل السيارات بأنسب الأسعار." data-en="El Roby Car Rental - Premium car rental service in Cairo and Giza for years. We offer the best cars at the best prices.">الروبي لايجار السيارات - خدمة تأجير سيارات متميزة في القاهرة والجيزة منذ سنوات. نقدم أفضل السيارات بأنسب الأسعار.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#fleet" data-ar="السيارات" data-en="Fleet">السيارات</a></li>
+                        <li><a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+                        <li><a href="#pricing" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                        <li><a href="#locations" data-ar="الفروع" data-en="Locations">الفروع</a></li>
+                        <li><a href="#faq" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-ar="خدماتنا" data-en="Our Services">خدماتنا</h4>
+                    <ul>
+                        <li><a href="#services" data-ar="إيجار يومي" data-en="Daily Rental">إيجار يومي</a></li>
+                        <li><a href="#services" data-ar="إيجار شهري" data-en="Monthly Rental">إيجار شهري</a></li>
+                        <li><a href="#services" data-ar="سائق خاص" data-en="Private Driver">سائق خاص</a></li>
+                        <li><a href="#services" data-ar="توصيل مطار" data-en="Airport Pickup">توصيل مطار</a></li>
+                        <li><a href="#services" data-ar="رحلات خارجية" data-en="Out-of-Cairo Trips">رحلات خارجية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-ar="تواصل معنا" data-en="Contact">تواصل معنا</h4>
+                    <ul>
+                        <li><a href="https://wa.me/201000000000" target="_blank">💬 WhatsApp</a></li>
+                        <li><a href="tel:+201000000000">📞 +20 100 000 0000</a></li>
+                        <li><a href="mailto:info@elroby-rental.com">📧 info@elroby-rental.com</a></li>
+                        <li><a href="https://www.facebook.com/people/%D9%85%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%8A-%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/61559744343827/" target="_blank">📘 Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-ar="© ٢٠٢٦ الروبي لايجار السيارات. جميع الحقوق محفوظة." data-en="© 2026 El Roby Car Rental. All rights reserved.">© ٢٠٢٦ الروبي لايجار السيارات. جميع الحقوق محفوظة.</p>
+                <div class="footer-legal">
+                    <a href="#" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a>
+                    <a href="#" data-ar="الشروط والأحكام" data-en="Terms & Conditions">الشروط والأحكام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/201000000000?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%A6%D8%AC%D8%A7%D8%B1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 32 32" fill="white" width="32" height="32"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16.004c0 3.503 1.132 6.746 3.054 9.386L1.054 31.18l6.024-1.932A15.9 15.9 0 0 0 16.004 32C24.826 32 32 24.826 32 16.004S24.826 0 16.004 0zm9.316 22.594c-.39 1.1-1.932 2.014-3.14 2.28-.826.178-1.904.32-5.532-1.188-4.646-1.932-7.634-6.656-7.866-6.964-.222-.308-1.866-2.484-1.866-4.738s1.18-3.362 1.6-3.822c.42-.46.918-.576 1.224-.576.306 0 .612.002.878.016.282.014.662-.108.976.848.324.982 1.1 3.362 1.194 3.608.098.246.162.532.032.858-.13.326-.196.53-.39.814-.196.284-.412.634-.588.852-.196.238-.4.496-.172.974.228.478 1.014 1.672 2.178 2.71 1.496 1.334 2.758 1.748 3.152 1.942.394.196.624.164.854-.098.23-.262.984-1.148 1.246-1.542.262-.394.524-.328.884-.196.36.13 2.286 1.078 2.678 1.274.394.196.656.294.752.458.098.164.098.948-.292 2.048z"/></svg>
+        <span class="whatsapp-float-text" data-ar="محتاج مساعدة؟" data-en="Need help?">محتاج مساعدة؟</span>
+    </a>
+
+    <!-- Booking Confirmation Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-icon">✅</div>
+            <h3 data-ar="تم استلام طلبك!" data-en="Booking Request Received!">تم استلام طلبك!</h3>
+            <p data-ar="هنتواصل معاك على واتساب خلال ٥ دقائق لتأكيد الحجز وتفاصيل السيارة المتاحة." data-en="We'll contact you on WhatsApp within 5 minutes to confirm your booking and available car details.">هنتواصل معاك على واتساب خلال ٥ دقائق لتأكيد الحجز وتفاصيل السيارة المتاحة.</p>
+            <div class="modal-summary" id="bookingSummary"></div>
+            <a href="" id="whatsappBookingLink" class="btn btn-whatsapp btn-lg btn-full" target="_blank" data-ar="💬 تأكيد عبر واتساب" data-en="💬 Confirm via WhatsApp">💬 تأكيد عبر واتساب</a>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
